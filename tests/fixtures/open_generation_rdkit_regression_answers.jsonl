@@ -6,5 +6,5 @@
 {"task_id":"rdkit_006_hba_hbd","candidates":[{"smiles":"CC(=O)Oc1ccccc1C(=O)O"}]}
 {"task_id":"rdkit_007_logp_target","candidates":[{"smiles":"Cc1cc(Cl)c(Cl)cc1C(=O)O"}]}
 {"task_id":"rdkit_008_sa_logp_target","candidates":[{"smiles":"CCCC"}]}
-{"task_id":"rdkit_009_chain_end_to_end_max","candidates":[{"smiles":"CCCCCC"}]}
-{"task_id":"rdkit_010_caffeine_similarity_max","candidates":[{"smiles":"COc1ccc(C(=O)N)cc1"}]}
+{"task_id":"rdkit_009_chain_end_to_end_max","candidates":[{"smiles":"Cl/N=N/N=N/N=N/N=N/N=N/N=N/N=N/N=N/N=N/N=N/CCCCCCCl"}]}
+{"task_id":"rdkit_010_caffeine_similarity_max","candidates":[{"smiles":"CC(C)n1c(=O)c2c(ncn2C)n(C)c1=O"}]}

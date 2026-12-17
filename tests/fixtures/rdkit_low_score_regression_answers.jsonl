@@ -1,0 +1,2 @@
+{"task_id":"rdkit_009_chain_end_to_end_max","candidates":[{"smiles":"CCCCCC"}]}
+{"task_id":"rdkit_010_caffeine_similarity_max","candidates":[{"smiles":"COc1ccc(C(=O)N)cc1"}]}

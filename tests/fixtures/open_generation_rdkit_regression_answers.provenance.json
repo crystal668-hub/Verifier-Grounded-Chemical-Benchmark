@@ -1,0 +1,542 @@
+{
+  "tag": "v1.0.0-rc",
+  "commit": "c4a705a06f8e5e7310a8ac40e81b7612caead055",
+  "python": "3.12.13",
+  "rdkit": "2026.3.2",
+  "date": "2026-12-17",
+  "original": "Rows 1-8 and low-score controls from RC fixture",
+  "selection": "Highest rescored eligible candidate, prefer July archive on ties then shorter SMILES",
+  "replacements": [
+    {
+      "task_id": "rdkit_009_chain_end_to_end_max",
+      "source": "open-generation-repeat1-12h-20261204/results/baseline-observations.csv",
+      "trial_id": "cc32da3f-8e02-43b3-812c-e2ece2f0bafd",
+      "view": "baseline-2h",
+      "model": "claude-opus-5.5",
+      "harness": "hermes",
+      "execution_budget_seconds": "7200",
+      "source_score": 1.0,
+      "eligible_unique": 10
+    },
+    {
+      "task_id": "rdkit_010_caffeine_similarity_max",
+      "source": "docs/research/2026-07-28-vgb-13-task-raw-model-responses.md",
+      "line": 290,
+      "eligible_unique": 7
+    }
+  ],
+  "primary": [
+    {
+      "task_id": "rdkit_001_qed_max",
+      "sha256": "6ba3b7a39a6dab04ea755a34149f28766ef6a78649bc6bb7d23f411acaa5d099",
+      "scores": [
+        0.8810778082204156,
+        0.8810778082204156,
+        0.8810778082204156
+      ],
+      "properties": {
+        "qed": 0.8810778082204156
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "qed",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.8810778082204156,
+            "score": 0.8810778082204156,
+            "scoring_profile": "rdkit_qed_maximize_0p0_1p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.8810778082204156,
+        "geometry_quality_score": 1.0,
+        "score": 0.8810778082204156
+      }
+    },
+    {
+      "task_id": "rdkit_002_logp_window",
+      "sha256": "f0127efef8d1cd998b9b1ef295587dacd9cf97ef2d079e3cf2bff33c34259b1a",
+      "scores": [
+        0.9633999999999996,
+        0.9633999999999996,
+        0.9633999999999996
+      ],
+      "properties": {
+        "logp": 3.073200000000001
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "logp",
+            "type": "window",
+            "role": "main",
+            "value": 3.073200000000001,
+            "score": 0.9633999999999996,
+            "scoring_profile": "rdkit_logp_window_1p0_3p0_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9633999999999996,
+        "geometry_quality_score": 1.0,
+        "score": 0.9633999999999996
+      }
+    },
+    {
+      "task_id": "rdkit_003_tpsa_window",
+      "sha256": "1c1e199f2c38085d07f3a7d160554ab8ae62d2048ed89f63e9520916b6b2419a",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "properties": {
+        "tpsa": 63.60000000000001
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "tpsa",
+            "type": "window",
+            "role": "main",
+            "value": 63.60000000000001,
+            "score": 1.0,
+            "scoring_profile": "rdkit_tpsa_window_35p0_75p0_40p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      }
+    },
+    {
+      "task_id": "rdkit_004_qed_sa",
+      "sha256": "de9063ac0716d969d11cecdc82d7413e838064b6cc2a917831f0705fd8b17293",
+      "scores": [
+        0.8788835428179828,
+        0.8788835428179828,
+        0.8788835428179828
+      ],
+      "properties": {
+        "qed": 0.8489671904749567,
+        "sa_score": 1.8113130701348688
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "qed",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.8489671904749567,
+            "score": 0.8489671904749567,
+            "scoring_profile": "rdkit_qed_maximize_0p0_1p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "sa_score",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.8113130701348688,
+            "score": 0.9098541033183479,
+            "scoring_profile": "rdkit_sa_score_minimize_1p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.8788835428179828,
+        "geometry_quality_score": 1.0,
+        "score": 0.8788835428179828
+      }
+    },
+    {
+      "task_id": "rdkit_005_logp_tpsa",
+      "sha256": "9c043f7eee63e09c53a2c095bacfd61ce3a76e1782ea0065470fccdffd962fe3",
+      "scores": [
+        0.9815294188153504,
+        0.9815294188153504,
+        0.9815294188153504
+      ],
+      "properties": {
+        "logp": 3.073200000000001,
+        "tpsa": 37.3
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "logp",
+            "type": "window",
+            "role": "main",
+            "value": 3.073200000000001,
+            "score": 0.9633999999999996,
+            "scoring_profile": "rdkit_logp_window_1p0_3p0_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "tpsa",
+            "type": "window",
+            "role": "main",
+            "value": 37.3,
+            "score": 1.0,
+            "scoring_profile": "rdkit_tpsa_window_35p0_75p0_40p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9815294188153504,
+        "geometry_quality_score": 1.0,
+        "score": 0.9815294188153504
+      }
+    },
+    {
+      "task_id": "rdkit_006_hba_hbd",
+      "sha256": "ae0dae19921396bbef773de5f55260215fa56232a977c1a81d86b6fd6276f531",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "properties": {
+        "hba": 3,
+        "hbd": 1
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "hba",
+            "type": "window",
+            "role": "main",
+            "value": 3.0,
+            "score": 1.0,
+            "scoring_profile": "rdkit_hba_window_2_4_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "hbd",
+            "type": "window",
+            "role": "main",
+            "value": 1.0,
+            "score": 1.0,
+            "scoring_profile": "rdkit_hbd_window_1_2_1p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      }
+    },
+    {
+      "task_id": "rdkit_007_logp_target",
+      "sha256": "d5c3c87f776a98098ad45c7a02a9185662b34d6accdd35d1a31a6d5c94e85aa3",
+      "scores": [
+        0.9999933333333327,
+        0.9999933333333327,
+        0.9999933333333327
+      ],
+      "properties": {
+        "atom_count": 18,
+        "element_counts": {
+          "C": 8,
+          "Cl": 2,
+          "H": 6,
+          "O": 2
+        },
+        "element_fractions": {
+          "C": 0.4444444444444444,
+          "Cl": 0.1111111111111111,
+          "H": 0.3333333333333333,
+          "O": 0.1111111111111111
+        },
+        "logp": 3.000020000000002
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "logp",
+            "type": "target",
+            "role": "main",
+            "value": 3.000020000000002,
+            "score": 0.9999933333333327,
+            "scoring_profile": "rdkit_logp_target_3p0_3p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9999933333333327,
+        "geometry_quality_score": 1.0,
+        "score": 0.9999933333333327
+      }
+    },
+    {
+      "task_id": "rdkit_008_sa_logp_target",
+      "sha256": "6d7ccbe4cb8d6250a74c05656ea4d832909f25ebff6213dd9dd7cb68d10592bb",
+      "scores": [
+        0.6021333333333334,
+        0.6021333333333334,
+        0.6021333333333334
+      ],
+      "properties": {
+        "atom_count": 14,
+        "element_counts": {
+          "C": 4,
+          "H": 10
+        },
+        "element_fractions": {
+          "C": 0.2857142857142857,
+          "H": 0.7142857142857143
+        },
+        "sa_score": 1.605723046467979,
+        "hard_constraint_passed": true,
+        "logp": 1.8064
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "logp",
+            "type": "target",
+            "role": "main",
+            "value": 1.8064,
+            "score": 0.6021333333333334,
+            "scoring_profile": "rdkit_logp_target_3p0_3p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.6021333333333334,
+        "geometry_quality_score": 1.0,
+        "score": 0.6021333333333334
+      }
+    },
+    {
+      "task_id": "rdkit_009_chain_end_to_end_max",
+      "sha256": "7643fa4b7e764491985868cafe401a8a7421c96a5b6fd8db54b4ecde0baca550",
+      "scores": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "properties": {
+        "atom_count_including_h": 40,
+        "carbon_count": 6,
+        "chain_endpoint_atom_indices": [
+          26,
+          21
+        ],
+        "chain_match_atom_indices": [
+          26,
+          25,
+          24,
+          23,
+          22,
+          21
+        ],
+        "converged_conformer_count": 3,
+        "elements": [
+          "C",
+          "Cl",
+          "N"
+        ],
+        "forcefield_name": "UFF",
+        "formal_charge": 0,
+        "heavy_atom_count": 28,
+        "mw": 435.2080000000003,
+        "requested_conformer_count": 20,
+        "retained_conformer_count": 20,
+        "selected_conformer_id": 6,
+        "selected_uff_energy_kcal_mol": 8.63372925045873,
+        "terminal_atom_distance": 25.83992909834946,
+        "terminal_atom_indices": [
+          0,
+          27
+        ],
+        "terminal_atom_pair_indices": [
+          0,
+          27
+        ]
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "terminal_atom_distance",
+            "type": "maximize",
+            "role": "main",
+            "value": 25.83992909834946,
+            "score": 1.0,
+            "scoring_profile": "rdkit_terminal_atom_distance_maximize_6p36_21p68_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      }
+    },
+    {
+      "task_id": "rdkit_010_caffeine_similarity_max",
+      "sha256": "550d53567819ea9cdac739dcbd438afb21340e0c02d0704bb1223e75d9c3dc12",
+      "scores": [
+        0.6875,
+        0.6875,
+        0.6875
+      ],
+      "properties": {
+        "logp": 0.014599999999999946,
+        "qed": 0.6827405283186883,
+        "reference_sa_score": 2.29798245679401,
+        "sa_score": 2.5071539698538263,
+        "hard_constraint_passed": true,
+        "caffeine_morgan_tanimoto": 0.6875,
+        "fingerprint_radius": 2,
+        "fingerprint_size": 2048
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "caffeine_morgan_tanimoto",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.6875,
+            "score": 0.6875,
+            "scoring_profile": "rdkit_caffeine_morgan_tanimoto_maximize_0p0_1p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.6875,
+        "geometry_quality_score": 1.0,
+        "score": 0.6875
+      }
+    }
+  ],
+  "low_score_controls": [
+    {
+      "task_id": "rdkit_009_chain_end_to_end_max",
+      "sha256": "a87b89956a7adac6e557300d35b544d717f1c4a702a8128ab6e334972d663ded",
+      "scores": [
+        0.0005511926297420144,
+        0.0005511926297420144,
+        0.0005511926297420144
+      ],
+      "properties": {
+        "atom_count_including_h": 20,
+        "carbon_count": 6,
+        "chain_endpoint_atom_indices": [
+          0,
+          5
+        ],
+        "chain_match_atom_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "converged_conformer_count": 7,
+        "elements": [
+          "C"
+        ],
+        "forcefield_name": "UFF",
+        "formal_charge": 0,
+        "heavy_atom_count": 6,
+        "mw": 86.178,
+        "requested_conformer_count": 20,
+        "retained_conformer_count": 7,
+        "selected_conformer_id": 4,
+        "selected_uff_energy_kcal_mol": 3.2621470164484467,
+        "terminal_atom_distance": 6.368444271087647,
+        "terminal_atom_indices": [
+          0,
+          5
+        ],
+        "terminal_atom_pair_indices": [
+          0,
+          5
+        ]
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "terminal_atom_distance",
+            "type": "maximize",
+            "role": "main",
+            "value": 6.368444271087647,
+            "score": 0.0005511926297420144,
+            "scoring_profile": "rdkit_terminal_atom_distance_maximize_6p36_21p68_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.0005511926297420144,
+        "geometry_quality_score": 1.0,
+        "score": 0.0005511926297420144
+      }
+    },
+    {
+      "task_id": "rdkit_010_caffeine_similarity_max",
+      "sha256": "d141c6efe2ae38463e5aee1980000c338e83d60944ba050a67c1fbcc26c809d4",
+      "scores": [
+        0.09523809523809523,
+        0.09523809523809523,
+        0.09523809523809523
+      ],
+      "properties": {
+        "logp": 0.7941000000000001,
+        "qed": 0.6790575842877808,
+        "reference_sa_score": 2.29798245679401,
+        "sa_score": 1.257958797835693,
+        "hard_constraint_passed": true,
+        "caffeine_morgan_tanimoto": 0.09523809523809523,
+        "fingerprint_radius": 2,
+        "fingerprint_size": 2048
+      },
+      "components": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "caffeine_morgan_tanimoto",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.09523809523809523,
+            "score": 0.09523809523809523,
+            "scoring_profile": "rdkit_caffeine_morgan_tanimoto_maximize_0p0_1p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.09523809523809523,
+        "geometry_quality_score": 1.0,
+        "score": 0.09523809523809523
+      }
+    }
+  ]
+}
