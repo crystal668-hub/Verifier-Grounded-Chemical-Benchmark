@@ -74,6 +74,7 @@ exclude = [
     "/releases/",
     "/task_backups/",
     "/tests/fixtures/*_regression_answers.jsonl",
+    "/tests/fixtures/*_regression_answers.provenance.json",
     "/review_system/",
     "/src/verifier_grounded_benchmark/task/calibration/",
 ]

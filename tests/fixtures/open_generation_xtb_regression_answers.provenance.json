@@ -1,0 +1,256 @@
+[
+  {
+    "task_id": "xtb_001_gap_window",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "a7b6961da0a050966c35d3129b567cabeefd7e7447c3da7c3362c21651a34d10",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_002_dipole_window",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "ce065ac7c66e33a7158fbb483d2de9833cf6281eecf80cd859ce3084fb904d1e",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_003_gap_max",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "4461fd8c5a4dd267f899f897e6bd65fe8b6536ea8cfda43cdf99bbe8259726ae",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_004_gap_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "f7a2c638f4b0f6a8fc8fef118ab6e592c427050fa70242876dd540d5a14f45e9",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_005_dipole_max",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "06dcaa0b1a999f25037ab29dd9110fc75994ceb2d004b34126b81be537943195",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_006_low_gap_high_dipole_opt",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "19a3ffbc3768856195c4205b515a5a5c7fb7f709cde59dbd5f2d7efa69367c83",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_007_gap_dipole_window",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "530bdbacdd62c761214b6abdfb79394e2fcbeebd3104200868116889ac7555eb",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_008_lumo_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_lumo_min_008_positive_push_pull_cinnamonitrile",
+    "original_task_id": "xtb_lumo_min_008",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "3b3cfc2026bd805a2e111e758ff3c42145995fe6c6070991c80a898282b8e3dd",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_009_polarizability_dipole_opt",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_polarizability_dipole_opt_009_positive_dicyanobenzene",
+    "original_task_id": "xtb_polarizability_dipole_opt_009",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "a2f6f4d3f69d816c171e29e021f8b51eba19b87c9440fd56c5f2f8e1155167ea",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_010_solvation_selectivity_alpb",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_solvation_selectivity_alpb_010_positive_dimethylamino_nitrobenzene",
+    "original_task_id": "xtb_solvation_selectivity_alpb_010",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "564cfc88689999a6491a794c6b1ecaec4faec267908bc9af9999066b1f610fa1",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_011_electrophilicity_max",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_electrophilicity_max_011_positive_push_pull_cinnamonitrile",
+    "original_task_id": "xtb_electrophilicity_max_011",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "8c3a8eebb397d0059d84cb249bef675c19cbc4706e0f1cd1127149c05ec8ccf1",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_012_fukui_carbon_site",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_fukui_carbon_site_012_positive_qm9_gdb9_000059",
+    "original_task_id": "xtb_fukui_carbon_site_012",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "5037f8afa2d4bba0755f6ebfba4cf72f19281930cc99f57f55d6aece2263a06e",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_013_hessian_thermo_stability",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/legacy_answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "xtb_hessian_thermo_stability_013_positive_qm9_gdb9_000041",
+    "original_task_id": "xtb_hessian_thermo_stability_013",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "5e613202b3b39a8de875b33bd03c0f4023e35bdc731775f89693d30a41a4b012",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_014_formula_dipole_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "task2_symmetric_aminyl_seed_41",
+    "original_task_id": "xtb_formula_dipole_min_014",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "c8614ae1edacd6c47be2861bf55c607fcfb4d7dd2c306926b9413ee522a5c10c",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_015_two_fluorine_gap_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "task3_difluorobenzoquinone_seed_31",
+    "original_task_id": "xtb_two_fluorine_gap_min_015",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "f4376d6b0ff91d042bc1066b832c128badc14ffedcec1e483d82c43d74e7ed33",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_016_c10_f2_gap_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "src/verifier_grounded_benchmark/task/calibration/xtb/answers.jsonl",
+    "source_version": "ad9369785b0a0947780b3c5f49370d427e9a8e8f",
+    "candidate_id": "task4_difluoronaphthoquinone_seed_37",
+    "original_task_id": "xtb_c10_f2_gap_min_016",
+    "selection_reason": "Highest scoring historical positive control in RC screening, above 0.6",
+    "candidate_sha256": "60dc0d9eef4a9a7b6cdf3458c539312c71a568c11686b0bc495c10511687cbd0",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_017_roy_singlepoint_energy_min",
+    "candidate_source": "docs/research/2026-07-28-vgb-13-task-raw-model-responses.md",
+    "source_version": "f394cc108131490092daa935d1031af0d3d8a662",
+    "source_trial_id": null,
+    "source_score": 1,
+    "source_score_protocol": "July report before energy recalibration",
+    "candidate_id": "gpt-5.6-sol / skills-off L1243-1274",
+    "selection_reason": "Lowest independently rechecked July energy with archived coordinates. Expert seeds below threshold.",
+    "candidate_sha256": "f0e53763fe171f533a5a4931957d916e65f79dfacdf4b93ae5989d05402c1070",
+    "verification_status": "passed 3/3",
+    "excluded_pilot": {
+      "candidate_source": "formal repeat1 skills_off",
+      "source_version": "1.0.0rc1",
+      "source_trial_id": "53a9448f-9ba5-4673-8d69-202a1e750199",
+      "source_score": 1.0,
+      "execution_budget_seconds": 7200,
+      "model": "gpt-6.1-sol",
+      "harness": "claude-code",
+      "views": [
+        "baseline-2h",
+        "amended-12h"
+      ],
+      "invocation_sha256": "8db8fb52017ddbab8983d294d065769af7955303d0726054a8926f2f37192c9c",
+      "selection_reason": "Superseded by archived July candidate per source priority",
+      "verification_status": "passed 3/3"
+    }
+  },
+  {
+    "task_id": "xtb_018_ritonavir_optimized_energy_min",
+    "candidate_source": "docs/research/2026-07-28-vgb-13-task-raw-model-responses.md",
+    "source_version": "f394cc108131490092daa935d1031af0d3d8a662",
+    "source_trial_id": null,
+    "source_score": 1,
+    "source_score_protocol": "July report before energy recalibration",
+    "candidate_id": "gpt-5.6-sol / skills-on L1723-1825",
+    "selection_reason": "Lowest independently rechecked July energy with archived coordinates. Expert seeds below threshold.",
+    "candidate_sha256": "2724a5604c23b6b2d5d26ca3c1789f344a792a958cad21eedb4453c9f1d5e4d3",
+    "verification_status": "passed 3/3",
+    "excluded_pilot": {
+      "candidate_source": "formal repeat1 skills_off",
+      "source_version": "1.0.0rc1",
+      "source_trial_id": "9be07ca4-cb5d-45a5-b0dd-1cde3c3526fe",
+      "source_score": 0.9217259243486182,
+      "execution_budget_seconds": 7200,
+      "model": "gpt-6.1-sol",
+      "harness": "hermes",
+      "views": [
+        "baseline-2h",
+        "amended-12h"
+      ],
+      "invocation_sha256": "c241c7d549c3fc1ac09c0c4273f09c844a310d997a8ca58c30eb2f8ef867913d",
+      "selection_reason": "Superseded by archived July candidate per source priority",
+      "verification_status": "passed 3/3"
+    }
+  },
+  {
+    "task_id": "xtb_019_odd_element_counts_gap_max",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "88c67c333f5a74fba4369c33411a7d96b74a231da88767227120d7c72df5527e",
+    "verification_status": "passed 3/3"
+  },
+  {
+    "task_id": "xtb_020_pyrene_substituent_energy_min",
+    "source_trial_id": null,
+    "source_score": null,
+    "candidate_source": "RC fixture",
+    "source_version": "v1.0.0-rc",
+    "selection_reason": "Retain original input byte for byte",
+    "candidate_sha256": "abf1fd4db5ec1310ad888e8854a86536746a4580ef73fbb28da355917b7d81e0",
+    "verification_status": "passed 3/3"
+  }
+]

@@ -18,6 +18,7 @@ public sample answers. Development regression fixtures are excluded from wheel/s
 - [Installation, QuickStart and API/CLI contracts](src/verifier_grounded_benchmark/README.md)
 - [RC changes, migration and verification boundaries](docs/research/2026-10-28-v1.0.0-rc-release-notes.md)
 - [Detailed implementation and acceptance plan](docs/research/2026-10-28-v1.0.0-rc-implementation-plan.md)
+- [Full xTB regression commands](docs/tracks/xTB.md#严格全量回归) and [supplementary validation](docs/research/2026-12-17-xtb-full-regression-validation.md)
 - [Formal task inventory](docs/benchmark_registered_tasks.md)
 
 This RC delivery consists of local distribution artifacts, release materials

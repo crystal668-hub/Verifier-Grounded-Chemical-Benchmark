@@ -1,0 +1,6434 @@
+{
+  "protocol": "v1.0.0-rc",
+  "wall_seconds": 272.17301,
+  "worker_seconds": 816.3381717079319,
+  "summary": [
+    {
+      "task_id": "xtb_001_gap_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            5.393762076708,
+            5.393762076708,
+            5.393762076708
+          ],
+          "mean": 5.393762076708,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            2.0680558583811692e-09,
+            2.0680558583811692e-09,
+            2.0680558583811692e-09
+          ],
+          "mean": 2.0680558583811692e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.2077890001237392
+    },
+    {
+      "task_id": "xtb_002_dipole_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            3.967,
+            3.967,
+            3.967
+          ],
+          "mean": 3.967,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            1.2707638672049734e-08,
+            1.2707638672049734e-08,
+            1.2707638672049734e-08
+          ],
+          "mean": 1.2707638672049734e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.1949710831977427
+    },
+    {
+      "task_id": "xtb_003_gap_max",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            11.616108163573,
+            11.616108163573,
+            11.616108163573
+          ],
+          "mean": 11.616108163573,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.795036442183062e-10,
+            9.795036442183062e-10,
+            9.795036442183062e-10
+          ],
+          "mean": 9.795036442183062e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.456448208540678
+    },
+    {
+      "task_id": "xtb_004_gap_min",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.29922885632,
+            1.29922885632,
+            1.29922885632
+          ],
+          "mean": 1.29922885632,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.5089263489734984e-08,
+            4.5089263489734984e-08,
+            4.5089263489734984e-08
+          ],
+          "mean": 4.5089263489734984e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.738452416844666
+    },
+    {
+      "task_id": "xtb_005_dipole_max",
+      "scores": {
+        "values": [
+          0.6677939128704993,
+          0.6677939128704993,
+          0.6677939128704993
+        ],
+        "mean": 0.6677939128704993,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            10.034,
+            10.034,
+            10.034
+          ],
+          "mean": 10.034,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            7.945657769275818e-09,
+            7.945657769275818e-09,
+            7.945657769275818e-09
+          ],
+          "mean": 7.945657769275818e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.6050472501665354
+    },
+    {
+      "task_id": "xtb_006_low_gap_high_dipole_opt",
+      "scores": {
+        "values": [
+          0.9974868218183057,
+          0.9974868218183057,
+          0.9974868218183057
+        ],
+        "mean": 0.9974868218183057,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.431929325415,
+            1.431929325415,
+            1.431929325415
+          ],
+          "mean": 1.431929325415,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            13.471,
+            13.471,
+            13.471
+          ],
+          "mean": 13.471,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.9776188330724835
+    },
+    {
+      "task_id": "xtb_007_gap_dipole_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            3.63445148358,
+            3.63445148358,
+            3.63445148358
+          ],
+          "mean": 3.63445148358,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            3.969,
+            3.969,
+            3.969
+          ],
+          "mean": 3.969,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.796003184824414e-10,
+            9.796003184824414e-10,
+            9.796003184824414e-10
+          ],
+          "mean": 9.796003184824414e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.121464083902538
+    },
+    {
+      "task_id": "xtb_008_lumo_min",
+      "scores": {
+        "values": [
+          0.7574500188608072,
+          0.7574500188608072,
+          0.7574500188608072
+        ],
+        "mean": 0.7574500188608072,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "lumo_energy": {
+          "values": [
+            -8.5664,
+            -8.5664,
+            -8.5664
+          ],
+          "mean": -8.5664,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.6791867497377098
+    },
+    {
+      "task_id": "xtb_009_polarizability_dipole_opt",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "polarizability_per_heavy_atom": {
+          "values": [
+            9.343098600000001,
+            9.343098600000001,
+            9.343098600000001
+          ],
+          "mean": 9.343098600000001,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            3.969,
+            3.969,
+            3.969
+          ],
+          "mean": 3.969,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.796003184824414e-10,
+            9.796003184824414e-10,
+            9.796003184824414e-10
+          ],
+          "mean": 9.796003184824414e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.0793106234632432
+    },
+    {
+      "task_id": "xtb_010_solvation_selectivity_alpb",
+      "scores": {
+        "values": [
+          0.722355850841564,
+          0.722355850841564,
+          0.722355850841564
+        ],
+        "mean": 0.722355850841564,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "alpb_water_hexane_selectivity": {
+          "values": [
+            0.23772563040053657,
+            0.23772563040053657,
+            0.23772563040053657
+          ],
+          "mean": 0.23772563040053657,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            7.945657769275818e-09,
+            7.945657769275818e-09,
+            7.945657769275818e-09
+          ],
+          "mean": 7.945657769275818e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.327471749857068
+    },
+    {
+      "task_id": "xtb_011_electrophilicity_max",
+      "scores": {
+        "values": [
+          0.7577084198211118,
+          0.7577084198211118,
+          0.7577084198211118
+        ],
+        "mean": 0.7577084198211118,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "global_electrophilicity": {
+          "values": [
+            2.4939,
+            2.4939,
+            2.4939
+          ],
+          "mean": 2.4939,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 5.92562779225409
+    },
+    {
+      "task_id": "xtb_012_fukui_carbon_site",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "max_f_plus_on_carbon": {
+          "values": [
+            0.276,
+            0.276,
+            0.276
+          ],
+          "mean": 0.276,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "f_plus_contrast": {
+          "values": [
+            0.09400000000000003,
+            0.09400000000000003,
+            0.09400000000000003
+          ],
+          "mean": 0.09400000000000003,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            0.009493110657446084,
+            0.009493110657446084,
+            0.009493110657446084
+          ],
+          "mean": 0.009493110657446084,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.5299679171293974
+    },
+    {
+      "task_id": "xtb_013_hessian_thermo_stability",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "entropy_298_per_heavy_atom": {
+          "values": [
+            76.094775,
+            76.094775,
+            76.094775
+          ],
+          "mean": 76.094775,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            0.007764837583575129,
+            0.007764837583575129,
+            0.007764837583575129
+          ],
+          "mean": 0.007764837583575129,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.7650951673276722
+    },
+    {
+      "task_id": "xtb_014_formula_dipole_min",
+      "scores": {
+        "values": [
+          0.9366846961501749,
+          0.9366846961501749,
+          0.9366846961501749
+        ],
+        "mean": 0.9366846961501749,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            3.44,
+            3.44,
+            3.44
+          ],
+          "mean": 3.44,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 13.353799458127469
+    },
+    {
+      "task_id": "xtb_015_two_fluorine_gap_min",
+      "scores": {
+        "values": [
+          0.9581228521778071,
+          0.9581228521778071,
+          0.9581228521778071
+        ],
+        "mean": 0.9581228521778071,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.708147532389,
+            1.708147532389,
+            1.708147532389
+          ],
+          "mean": 1.708147532389,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 1.2024920000694692
+    },
+    {
+      "task_id": "xtb_016_c10_f2_gap_min",
+      "scores": {
+        "values": [
+          0.9999999707706946,
+          0.9999999707706946,
+          0.9999999707706946
+        ],
+        "mean": 0.9999999707706946,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.242667212871,
+            1.242667212871,
+            1.242667212871
+          ],
+          "mean": 1.242667212871,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 1.2768037910573184
+    },
+    {
+      "task_id": "xtb_017_roy_singlepoint_energy_min",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -50.302552312418,
+            -50.302552312418,
+            -50.302552312418
+          ],
+          "mean": -50.302552312418,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 1.201504500117153
+    },
+    {
+      "task_id": "xtb_018_ritonavir_optimized_energy_min",
+      "scores": {
+        "values": [
+          0.8927117499133161,
+          0.8927117499133161,
+          0.8927117499133161
+        ],
+        "mean": 0.8927117499133161,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -148.210476869589,
+            -148.210476869589,
+            -148.210476869589
+          ],
+          "mean": -148.210476869589,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.7932566655799747
+    },
+    {
+      "task_id": "xtb_019_odd_element_counts_gap_max",
+      "scores": {
+        "values": [
+          0.9991703611151806,
+          0.9991703611151806,
+          0.9991703611151806
+        ],
+        "mean": 0.9991703611151806,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            11.893113997256,
+            11.893113997256,
+            11.893113997256
+          ],
+          "mean": 11.893113997256,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 1.4414337081834674
+    },
+    {
+      "task_id": "xtb_020_pyrene_substituent_energy_min",
+      "scores": {
+        "values": [
+          0.9965293140347906,
+          0.9962731438598157,
+          0.9960993905265351
+        ],
+        "mean": 0.9963006161403805,
+        "sd": 0.00021627436368479132,
+        "span": 0.0004299235082555475
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -63.569740108545,
+            -63.56973937846,
+            -63.569738883263
+          ],
+          "mean": -63.569739456756,
+          "sd": 6.163819365021177e-07,
+          "span": 1.2252819985292263e-06
+        }
+      },
+      "total_seconds": 756.4604307091795
+    }
+  ],
+  "runs": [
+    {
+      "task_id": "xtb_001_gap_window",
+      "candidate_sha256": "a7b6961da0a050966c35d3129b567cabeefd7e7447c3da7c3362c21651a34d10",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:13.410752+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 5.393762076708,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_3p5_5p5_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 2.0680558583811692e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 4,
+        "charge": 0,
+        "electron_count": 94,
+        "element_counts": {
+          "C": 4,
+          "F": 7,
+          "N": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "N"
+        ],
+        "formula": "C4F7N",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 8,
+        "homo_lumo_gap": 5.393762076708,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.61626150475337,
+        "uhf": 0,
+        "relaxation_energy": 2.0680558583811692e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7442271672189236,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_001_gap_window",
+      "candidate_sha256": "a7b6961da0a050966c35d3129b567cabeefd7e7447c3da7c3362c21651a34d10",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:13.471151+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 5.393762076708,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_3p5_5p5_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 2.0680558583811692e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 4,
+        "charge": 0,
+        "electron_count": 94,
+        "element_counts": {
+          "C": 4,
+          "F": 7,
+          "N": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "N"
+        ],
+        "formula": "C4F7N",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 8,
+        "homo_lumo_gap": 5.393762076708,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.61626150475337,
+        "uhf": 0,
+        "relaxation_energy": 2.0680558583811692e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7404114580713212,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_001_gap_window",
+      "candidate_sha256": "a7b6961da0a050966c35d3129b567cabeefd7e7447c3da7c3362c21651a34d10",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:13.535844+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 5.393762076708,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_3p5_5p5_2p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 2.0680558583811692e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 4,
+        "charge": 0,
+        "electron_count": 94,
+        "element_counts": {
+          "C": 4,
+          "F": 7,
+          "N": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "N"
+        ],
+        "formula": "C4F7N",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 8,
+        "homo_lumo_gap": 5.393762076708,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.61626150475337,
+        "uhf": 0,
+        "relaxation_energy": 2.0680558583811692e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7231503748334944,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_002_dipole_window",
+      "candidate_sha256": "ce065ac7c66e33a7158fbb483d2de9833cf6281eecf80cd859ce3084fb904d1e",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:12.660611+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.967,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_5p5_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 1.2707638672049734e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 13,
+        "carbon_count": 3,
+        "charge": 0,
+        "dipole_moment": 3.967,
+        "dipole_moment_unit": "debye",
+        "electron_count": 72,
+        "element_counts": {
+          "C": 3,
+          "F": 3,
+          "H": 4,
+          "N": 1,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C3H4F3NO2",
+        "heavy_atom_count": 9,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 2.15682094144035,
+        "uhf": 0,
+        "relaxation_energy": 1.2707638672049734e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7499545412138104,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_002_dipole_window",
+      "candidate_sha256": "ce065ac7c66e33a7158fbb483d2de9833cf6281eecf80cd859ce3084fb904d1e",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:12.761413+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.967,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_5p5_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 1.2707638672049734e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 13,
+        "carbon_count": 3,
+        "charge": 0,
+        "dipole_moment": 3.967,
+        "dipole_moment_unit": "debye",
+        "electron_count": 72,
+        "element_counts": {
+          "C": 3,
+          "F": 3,
+          "H": 4,
+          "N": 1,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C3H4F3NO2",
+        "heavy_atom_count": 9,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 2.15682094144035,
+        "uhf": 0,
+        "relaxation_energy": 1.2707638672049734e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7095841667614877,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_002_dipole_window",
+      "candidate_sha256": "ce065ac7c66e33a7158fbb483d2de9833cf6281eecf80cd859ce3084fb904d1e",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:12.800270+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.967,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_5p5_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 1.2707638672049734e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 13,
+        "carbon_count": 3,
+        "charge": 0,
+        "dipole_moment": 3.967,
+        "dipole_moment_unit": "debye",
+        "electron_count": 72,
+        "element_counts": {
+          "C": 3,
+          "F": 3,
+          "H": 4,
+          "N": 1,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C3H4F3NO2",
+        "heavy_atom_count": 9,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 2.15682094144035,
+        "uhf": 0,
+        "relaxation_energy": 1.2707638672049734e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.7354323752224445,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_003_gap_max",
+      "candidate_sha256": "4461fd8c5a4dd267f899f897e6bd65fe8b6536ea8cfda43cdf99bbe8259726ae",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:11.847505+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.616108163573,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_maximize_10p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.795036442183062e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 82,
+        "element_counts": {
+          "C": 3,
+          "F": 6,
+          "H": 2,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C3H2F6O",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 7,
+        "homo_lumo_gap": 11.616108163573,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.28771084694761,
+        "uhf": 0,
+        "relaxation_energy": 9.795036442183062e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.812907500192523,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_003_gap_max",
+      "candidate_sha256": "4461fd8c5a4dd267f899f897e6bd65fe8b6536ea8cfda43cdf99bbe8259726ae",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:11.939920+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.616108163573,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_maximize_10p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.795036442183062e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 82,
+        "element_counts": {
+          "C": 3,
+          "F": 6,
+          "H": 2,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C3H2F6O",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 7,
+        "homo_lumo_gap": 11.616108163573,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.28771084694761,
+        "uhf": 0,
+        "relaxation_energy": 9.795036442183062e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.821362083312124,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_003_gap_max",
+      "candidate_sha256": "4461fd8c5a4dd267f899f897e6bd65fe8b6536ea8cfda43cdf99bbe8259726ae",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:11.977965+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.616108163573,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_maximize_10p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.795036442183062e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 82,
+        "element_counts": {
+          "C": 3,
+          "F": 6,
+          "H": 2,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C3H2F6O",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 7,
+        "homo_lumo_gap": 11.616108163573,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 2.28771084694761,
+        "uhf": 0,
+        "relaxation_energy": 9.795036442183062e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.822178625036031,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_004_gap_min",
+      "candidate_sha256": "f7a2c638f4b0f6a8fc8fef118ab6e592c427050fa70242876dd540d5a14f45e9",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:10.916497+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.29922885632,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.5089263489734984e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 34,
+        "carbon_count": 14,
+        "charge": 0,
+        "electron_count": 142,
+        "element_counts": {
+          "C": 14,
+          "H": 14,
+          "N": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C14H14N4O2",
+        "heavy_atom_count": 20,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 6,
+        "homo_lumo_gap": 1.29922885632,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 5.81426940917945,
+        "uhf": 0,
+        "relaxation_energy": 4.5089263489734984e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9308833749964833,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_004_gap_min",
+      "candidate_sha256": "f7a2c638f4b0f6a8fc8fef118ab6e592c427050fa70242876dd540d5a14f45e9",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:11.034123+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.29922885632,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.5089263489734984e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 34,
+        "carbon_count": 14,
+        "charge": 0,
+        "electron_count": 142,
+        "element_counts": {
+          "C": 14,
+          "H": 14,
+          "N": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C14H14N4O2",
+        "heavy_atom_count": 20,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 6,
+        "homo_lumo_gap": 1.29922885632,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 5.81426940917945,
+        "uhf": 0,
+        "relaxation_energy": 4.5089263489734984e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9055152921937406,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_004_gap_min",
+      "candidate_sha256": "f7a2c638f4b0f6a8fc8fef118ab6e592c427050fa70242876dd540d5a14f45e9",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:11.075698+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.29922885632,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.5089263489734984e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 34,
+        "carbon_count": 14,
+        "charge": 0,
+        "electron_count": 142,
+        "element_counts": {
+          "C": 14,
+          "H": 14,
+          "N": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C14H14N4O2",
+        "heavy_atom_count": 20,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 6,
+        "homo_lumo_gap": 1.29922885632,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 5.81426940917945,
+        "uhf": 0,
+        "relaxation_energy": 4.5089263489734984e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9020537496544421,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_005_dipole_max",
+      "candidate_sha256": "06dcaa0b1a999f25037ab29dd9110fc75994ceb2d004b34126b81be537943195",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:10.054443+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 10.034,
+            "score": 0.6677939128704993,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.6677939128704993,
+        "geometry_quality_score": 1.0,
+        "score": 0.6677939128704993
+      },
+      "properties": {
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "dipole_moment": 10.034,
+        "dipole_moment_unit": "debye",
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8619450000114739,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_005_dipole_max",
+      "candidate_sha256": "06dcaa0b1a999f25037ab29dd9110fc75994ceb2d004b34126b81be537943195",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:10.164251+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 10.034,
+            "score": 0.6677939128704993,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.6677939128704993,
+        "geometry_quality_score": 1.0,
+        "score": 0.6677939128704993
+      },
+      "properties": {
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "dipole_moment": 10.034,
+        "dipole_moment_unit": "debye",
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8696394171565771,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_005_dipole_max",
+      "candidate_sha256": "06dcaa0b1a999f25037ab29dd9110fc75994ceb2d004b34126b81be537943195",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:10.202051+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 10.034,
+            "score": 0.6677939128704993,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.6677939128704993,
+        "geometry_quality_score": 1.0,
+        "score": 0.6677939128704993
+      },
+      "properties": {
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "dipole_moment": 10.034,
+        "dipole_moment_unit": "debye",
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8734628329984844,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_006_low_gap_high_dipole_opt",
+      "candidate_sha256": "19a3ffbc3768856195c4205b515a5a5c7fb7f709cde59dbd5f2d7efa69367c83",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:08.746212+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.431929325415,
+            "score": 0.9949799597011845,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 13.471,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9974868218183057,
+        "geometry_quality_score": 1.0,
+        "score": 0.9974868218183057
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "homo_lumo_gap": 1.431929325415,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "dipole_moment": 13.471,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.3081241250038147,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_006_low_gap_high_dipole_opt",
+      "candidate_sha256": "19a3ffbc3768856195c4205b515a5a5c7fb7f709cde59dbd5f2d7efa69367c83",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:08.815049+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.431929325415,
+            "score": 0.9949799597011845,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 13.471,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9974868218183057,
+        "geometry_quality_score": 1.0,
+        "score": 0.9974868218183057
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "homo_lumo_gap": 1.431929325415,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "dipole_moment": 13.471,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.349085624795407,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_006_low_gap_high_dipole_opt",
+      "candidate_sha256": "19a3ffbc3768856195c4205b515a5a5c7fb7f709cde59dbd5f2d7efa69367c83",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:08.881399+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.431929325415,
+            "score": 0.9949799597011845,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "maximize",
+            "role": "main",
+            "value": 13.471,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_maximize_3p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9974868218183057,
+        "geometry_quality_score": 1.0,
+        "score": 0.9974868218183057
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "homo_lumo_gap": 1.431929325415,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "dipole_moment": 13.471,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.3204090832732618,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_007_gap_dipole_window",
+      "candidate_sha256": "530bdbacdd62c761214b6abdfb79394e2fcbeebd3104200868116889ac7555eb",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:07.686975+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 3.63445148358,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_2p5_4p2_1p7_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p5_6p0_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 3.63445148358,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.67173770145761,
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.0590894590131938,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_007_gap_dipole_window",
+      "candidate_sha256": "530bdbacdd62c761214b6abdfb79394e2fcbeebd3104200868116889ac7555eb",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:07.769212+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 3.63445148358,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_2p5_4p2_1p7_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p5_6p0_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 3.63445148358,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.67173770145761,
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.04570799972862,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_007_gap_dipole_window",
+      "candidate_sha256": "530bdbacdd62c761214b6abdfb79394e2fcbeebd3104200868116889ac7555eb",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:07.864579+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "window",
+            "role": "main",
+            "value": 3.63445148358,
+            "score": 1.0,
+            "scoring_profile": "xtb_homo_lumo_gap_window_2p5_4p2_1p7_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p5_6p0_2p5_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 3.63445148358,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.67173770145761,
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.016666625160724,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_008_lumo_min",
+      "candidate_sha256": "3b3cfc2026bd805a2e111e758ff3c42145995fe6c6070991c80a898282b8e3dd",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:06.800729+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "lumo_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -8.5664,
+            "score": 0.7574500188608072,
+            "scoring_profile": "xtb_lumo_energy_minimize_neg_9p0_neg_6p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7574500188608072,
+        "geometry_quality_score": 1.0,
+        "score": 0.7574500188608072
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "lumo_energy": -8.5664,
+        "lumo_energy_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_lumo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8861329578794539,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_008_lumo_min",
+      "candidate_sha256": "3b3cfc2026bd805a2e111e758ff3c42145995fe6c6070991c80a898282b8e3dd",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:06.863969+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "lumo_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -8.5664,
+            "score": 0.7574500188608072,
+            "scoring_profile": "xtb_lumo_energy_minimize_neg_9p0_neg_6p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7574500188608072,
+        "geometry_quality_score": 1.0,
+        "score": 0.7574500188608072
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "lumo_energy": -8.5664,
+        "lumo_energy_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_lumo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.904965499881655,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_008_lumo_min",
+      "candidate_sha256": "3b3cfc2026bd805a2e111e758ff3c42145995fe6c6070991c80a898282b8e3dd",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:06.976387+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "lumo_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -8.5664,
+            "score": 0.7574500188608072,
+            "scoring_profile": "xtb_lumo_energy_minimize_neg_9p0_neg_6p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7574500188608072,
+        "geometry_quality_score": 1.0,
+        "score": 0.7574500188608072
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "lumo_energy": -8.5664,
+        "lumo_energy_unit": "eV",
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_lumo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8880882919766009,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_009_polarizability_dipole_opt",
+      "candidate_sha256": "a2f6f4d3f69d816c171e29e021f8b51eba19b87c9440fd56c5f2f8e1155167ea",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:05.788262+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "polarizability_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 9.343098600000001,
+            "score": 1.0,
+            "scoring_profile": "xtb_polarizability_per_heavy_atom_maximize_4p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_8p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.67173770145761,
+        "molecular_polarizability": 93.430986,
+        "molecular_polarizability_unit": "atomic_units",
+        "polarizability_per_heavy_atom": 9.343098600000001,
+        "polarizability_per_heavy_atom_unit": "atomic_units_per_heavy_atom",
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_polarizability_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.0122341657988727,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_009_polarizability_dipole_opt",
+      "candidate_sha256": "a2f6f4d3f69d816c171e29e021f8b51eba19b87c9440fd56c5f2f8e1155167ea",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:05.840076+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "polarizability_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 9.343098600000001,
+            "score": 1.0,
+            "scoring_profile": "xtb_polarizability_per_heavy_atom_maximize_4p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_8p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.67173770145761,
+        "molecular_polarizability": 93.430986,
+        "molecular_polarizability_unit": "atomic_units",
+        "polarizability_per_heavy_atom": 9.343098600000001,
+        "polarizability_per_heavy_atom_unit": "atomic_units_per_heavy_atom",
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_polarizability_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.023647999856621,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_009_polarizability_dipole_opt",
+      "candidate_sha256": "a2f6f4d3f69d816c171e29e021f8b51eba19b87c9440fd56c5f2f8e1155167ea",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:05.932852+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "polarizability_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 9.343098600000001,
+            "score": 1.0,
+            "scoring_profile": "xtb_polarizability_per_heavy_atom_maximize_4p0_12p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "dipole_moment",
+            "type": "window",
+            "role": "main",
+            "value": 3.969,
+            "score": 1.0,
+            "scoring_profile": "xtb_dipole_moment_window_3p0_8p0_5p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 9.796003184824414e-10,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 14,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 66,
+        "element_counts": {
+          "C": 8,
+          "H": 4,
+          "N": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N"
+        ],
+        "formula": "C8H4N2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.67173770145761,
+        "molecular_polarizability": 93.430986,
+        "molecular_polarizability_unit": "atomic_units",
+        "polarizability_per_heavy_atom": 9.343098600000001,
+        "polarizability_per_heavy_atom_unit": "atomic_units_per_heavy_atom",
+        "uhf": 0,
+        "dipole_moment": 3.969,
+        "dipole_moment_unit": "debye",
+        "relaxation_energy": 9.796003184824414e-10,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_polarizability_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.0434284578077495,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_010_solvation_selectivity_alpb",
+      "candidate_sha256": "564cfc88689999a6491a794c6b1ecaec4faec267908bc9af9999066b1f610fa1",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:04.993865+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "alpb_water_hexane_selectivity",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.23772563040053657,
+            "score": 0.722355850841564,
+            "scoring_profile": "xtb_alpb_water_hexane_selectivity_maximize_0p0_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.722355850841564,
+        "geometry_quality_score": 1.0,
+        "score": 0.722355850841564
+      },
+      "properties": {
+        "alpb_water_hexane_selectivity": 0.23772563040053657,
+        "alpb_water_hexane_selectivity_unit": "eV",
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "gsolv_hexane_eV": -0.4971190165815457,
+        "gsolv_water_eV": -0.7348446469820823,
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_solvation_selectivity_alpb_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.794274415820837,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_010_solvation_selectivity_alpb",
+      "candidate_sha256": "564cfc88689999a6491a794c6b1ecaec4faec267908bc9af9999066b1f610fa1",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:05.074104+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "alpb_water_hexane_selectivity",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.23772563040053657,
+            "score": 0.722355850841564,
+            "scoring_profile": "xtb_alpb_water_hexane_selectivity_maximize_0p0_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.722355850841564,
+        "geometry_quality_score": 1.0,
+        "score": 0.722355850841564
+      },
+      "properties": {
+        "alpb_water_hexane_selectivity": 0.23772563040053657,
+        "alpb_water_hexane_selectivity_unit": "eV",
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "gsolv_hexane_eV": -0.4971190165815457,
+        "gsolv_water_eV": -0.7348446469820823,
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_solvation_selectivity_alpb_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.76572733419016,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_010_solvation_selectivity_alpb",
+      "candidate_sha256": "564cfc88689999a6491a794c6b1ecaec4faec267908bc9af9999066b1f610fa1",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:05.165257+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "alpb_water_hexane_selectivity",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.23772563040053657,
+            "score": 0.722355850841564,
+            "scoring_profile": "xtb_alpb_water_hexane_selectivity_maximize_0p0_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 7.945657769275818e-09,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.722355850841564,
+        "geometry_quality_score": 1.0,
+        "score": 0.722355850841564
+      },
+      "properties": {
+        "alpb_water_hexane_selectivity": 0.23772563040053657,
+        "alpb_water_hexane_selectivity_unit": "eV",
+        "atom_count": 22,
+        "carbon_count": 8,
+        "charge": 0,
+        "electron_count": 88,
+        "element_counts": {
+          "C": 8,
+          "H": 10,
+          "N": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C8H10N2O2",
+        "gsolv_hexane_eV": -0.4971190165815457,
+        "gsolv_water_eV": -0.7348446469820823,
+        "heavy_atom_count": 12,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "max_absolute_coordinate": 4.47208720155412,
+        "uhf": 0,
+        "relaxation_energy": 7.945657769275818e-09,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_solvation_selectivity_alpb_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.767469999846071,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_011_electrophilicity_max",
+      "candidate_sha256": "8c3a8eebb397d0059d84cb249bef675c19cbc4706e0f1cd1127149c05ec8ccf1",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:02.965979+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "global_electrophilicity",
+            "type": "maximize",
+            "role": "main",
+            "value": 2.4939,
+            "score": 0.7577084198211118,
+            "scoring_profile": "xtb_global_electrophilicity_maximize_0p5_3p8_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7577084198211118,
+        "geometry_quality_score": 1.0,
+        "score": 0.7577084198211118
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "global_electrophilicity": 2.4939,
+        "global_electrophilicity_unit": "eV",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_electrophilicity_gfn1_ipea_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 2.02775154216215,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_011_electrophilicity_max",
+      "candidate_sha256": "8c3a8eebb397d0059d84cb249bef675c19cbc4706e0f1cd1127149c05ec8ccf1",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:03.123146+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "global_electrophilicity",
+            "type": "maximize",
+            "role": "main",
+            "value": 2.4939,
+            "score": 0.7577084198211118,
+            "scoring_profile": "xtb_global_electrophilicity_maximize_0p5_3p8_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7577084198211118,
+        "geometry_quality_score": 1.0,
+        "score": 0.7577084198211118
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "global_electrophilicity": 2.4939,
+        "global_electrophilicity_unit": "eV",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_electrophilicity_gfn1_ipea_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.9508465002290905,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_011_electrophilicity_max",
+      "candidate_sha256": "8c3a8eebb397d0059d84cb249bef675c19cbc4706e0f1cd1127149c05ec8ccf1",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:03.218133+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "global_electrophilicity",
+            "type": "maximize",
+            "role": "main",
+            "value": 2.4939,
+            "score": 0.7577084198211118,
+            "scoring_profile": "xtb_global_electrophilicity_maximize_0p5_3p8_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 4.8898809542248465e-08,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.7577084198211118,
+        "geometry_quality_score": 1.0,
+        "score": 0.7577084198211118
+      },
+      "properties": {
+        "atom_count": 37,
+        "carbon_count": 17,
+        "charge": 0,
+        "electron_count": 154,
+        "element_counts": {
+          "C": 17,
+          "H": 15,
+          "N": 3,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C17H15N3O2",
+        "global_electrophilicity": 2.4939,
+        "global_electrophilicity_unit": "eV",
+        "heavy_atom_count": 22,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 5,
+        "max_absolute_coordinate": 7.95538942171749,
+        "uhf": 0,
+        "relaxation_energy": 4.8898809542248465e-08,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_electrophilicity_gfn1_ipea_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 1.9470297498628497,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_012_fukui_carbon_site",
+      "candidate_sha256": "5037f8afa2d4bba0755f6ebfba4cf72f19281930cc99f57f55d6aece2263a06e",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:02.125780+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "max_f_plus_on_carbon",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.276,
+            "score": 1.0,
+            "scoring_profile": "xtb_max_f_plus_on_carbon_maximize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "f_plus_contrast",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.09400000000000003,
+            "score": 1.0,
+            "scoring_profile": "xtb_f_plus_contrast_maximize_0p0_0p15_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.009493110657446084,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 8,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 36,
+        "element_counts": {
+          "C": 3,
+          "H": 3,
+          "N": 1,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "f_plus_contrast": 0.09400000000000003,
+        "formula": "C3H3NO",
+        "heavy_atom_count": 5,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.175,
+        "max_f_plus_atom_index": 5,
+        "max_f_plus_atom_symbol": "C",
+        "max_f_plus_on_carbon": 0.276,
+        "uhf": 0,
+        "relaxation_energy": 0.009493110657446084,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_fukui_gfn1_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8400854170322418,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_012_fukui_carbon_site",
+      "candidate_sha256": "5037f8afa2d4bba0755f6ebfba4cf72f19281930cc99f57f55d6aece2263a06e",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:02.267894+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "max_f_plus_on_carbon",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.276,
+            "score": 1.0,
+            "scoring_profile": "xtb_max_f_plus_on_carbon_maximize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "f_plus_contrast",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.09400000000000003,
+            "score": 1.0,
+            "scoring_profile": "xtb_f_plus_contrast_maximize_0p0_0p15_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.009493110657446084,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 8,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 36,
+        "element_counts": {
+          "C": 3,
+          "H": 3,
+          "N": 1,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "f_plus_contrast": 0.09400000000000003,
+        "formula": "C3H3NO",
+        "heavy_atom_count": 5,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.175,
+        "max_f_plus_atom_index": 5,
+        "max_f_plus_atom_symbol": "C",
+        "max_f_plus_on_carbon": 0.276,
+        "uhf": 0,
+        "relaxation_energy": 0.009493110657446084,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_fukui_gfn1_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8551247920840979,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_012_fukui_carbon_site",
+      "candidate_sha256": "5037f8afa2d4bba0755f6ebfba4cf72f19281930cc99f57f55d6aece2263a06e",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:02.383244+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "max_f_plus_on_carbon",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.276,
+            "score": 1.0,
+            "scoring_profile": "xtb_max_f_plus_on_carbon_maximize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "f_plus_contrast",
+            "type": "maximize",
+            "role": "main",
+            "value": 0.09400000000000003,
+            "score": 1.0,
+            "scoring_profile": "xtb_f_plus_contrast_maximize_0p0_0p15_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.009493110657446084,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 8,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 36,
+        "element_counts": {
+          "C": 3,
+          "H": 3,
+          "N": 1,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "f_plus_contrast": 0.09400000000000003,
+        "formula": "C3H3NO",
+        "heavy_atom_count": 5,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "max_absolute_coordinate": 3.175,
+        "max_f_plus_atom_index": 5,
+        "max_f_plus_atom_symbol": "C",
+        "max_f_plus_on_carbon": 0.276,
+        "uhf": 0,
+        "relaxation_energy": 0.009493110657446084,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_fukui_gfn1_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.8347577080130577,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_013_hessian_thermo_stability",
+      "candidate_sha256": "5e613202b3b39a8de875b33bd03c0f4023e35bdc731775f89693d30a41a4b012",
+      "repeat": 1,
+      "started": "2026-12-17T09:48:01.170755+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "entropy_298_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 76.094775,
+            "score": 1.0,
+            "scoring_profile": "xtb_entropy_298_per_heavy_atom_maximize_50p0_80p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.007764837583575129,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 34,
+        "element_counts": {
+          "C": 3,
+          "H": 8,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "O"
+        ],
+        "entropy_298": 304.3791,
+        "entropy_298_per_heavy_atom": 76.094775,
+        "entropy_298_per_heavy_atom_unit": "J mol-1 K-1 per heavy atom",
+        "entropy_298_unit": "J mol-1 K-1",
+        "formula": "C3H8O",
+        "heavy_atom_count": 4,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 1,
+        "imaginary_frequency_count": 0,
+        "max_absolute_coordinate": 2.3245,
+        "uhf": 0,
+        "hard_constraint_passed": true,
+        "relaxation_energy": 0.007764837583575129,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_hessian_thermo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9548225421458483,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_013_hessian_thermo_stability",
+      "candidate_sha256": "5e613202b3b39a8de875b33bd03c0f4023e35bdc731775f89693d30a41a4b012",
+      "repeat": 2,
+      "started": "2026-12-17T09:48:01.370322+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "entropy_298_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 76.094775,
+            "score": 1.0,
+            "scoring_profile": "xtb_entropy_298_per_heavy_atom_maximize_50p0_80p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.007764837583575129,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 34,
+        "element_counts": {
+          "C": 3,
+          "H": 8,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "O"
+        ],
+        "entropy_298": 304.3791,
+        "entropy_298_per_heavy_atom": 76.094775,
+        "entropy_298_per_heavy_atom_unit": "J mol-1 K-1 per heavy atom",
+        "entropy_298_unit": "J mol-1 K-1",
+        "formula": "C3H8O",
+        "heavy_atom_count": 4,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 1,
+        "imaginary_frequency_count": 0,
+        "max_absolute_coordinate": 2.3245,
+        "uhf": 0,
+        "hard_constraint_passed": true,
+        "relaxation_energy": 0.007764837583575129,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_hessian_thermo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.897371250204742,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_013_hessian_thermo_stability",
+      "candidate_sha256": "5e613202b3b39a8de875b33bd03c0f4023e35bdc731775f89693d30a41a4b012",
+      "repeat": 3,
+      "started": "2026-12-17T09:48:01.470226+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "entropy_298_per_heavy_atom",
+            "type": "maximize",
+            "role": "main",
+            "value": 76.094775,
+            "score": 1.0,
+            "scoring_profile": "xtb_entropy_298_per_heavy_atom_maximize_50p0_80p0_v2",
+            "scoring_version": "linear_goal_v2"
+          },
+          {
+            "property": "relaxation_energy",
+            "type": "minimize",
+            "role": "quality_gate",
+            "value": 0.007764837583575129,
+            "score": 1.0,
+            "scoring_profile": "xtb_relaxation_energy_minimize_0p05_0p35_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 3,
+        "charge": 0,
+        "electron_count": 34,
+        "element_counts": {
+          "C": 3,
+          "H": 8,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "O"
+        ],
+        "entropy_298": 304.3791,
+        "entropy_298_per_heavy_atom": 76.094775,
+        "entropy_298_per_heavy_atom_unit": "J mol-1 K-1 per heavy atom",
+        "entropy_298_unit": "J mol-1 K-1",
+        "formula": "C3H8O",
+        "heavy_atom_count": 4,
+        "heavy_element_diversity": 2,
+        "hetero_atom_count": 1,
+        "imaginary_frequency_count": 0,
+        "max_absolute_coordinate": 2.3245,
+        "uhf": 0,
+        "hard_constraint_passed": true,
+        "relaxation_energy": 0.007764837583575129,
+        "relaxation_energy_unit": "eV"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_hessian_thermo_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          },
+          "xtb_relaxation_energy_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.912901374977082,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_014_formula_dipole_min",
+      "candidate_sha256": "c8614ae1edacd6c47be2861bf55c607fcfb4d7dd2c306926b9413ee522a5c10c",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:56.778194+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "minimize",
+            "role": "main",
+            "value": 3.44,
+            "score": 0.9366846961501749,
+            "scoring_profile": "xtb_dipole_moment_minimize_0p0_20p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9366846961501749,
+        "geometry_quality_score": 1.0,
+        "score": 0.9366846961501749
+      },
+      "properties": {
+        "atom_count": 39,
+        "carbon_count": 12,
+        "charge": 0,
+        "dipole_moment": 3.44,
+        "dipole_moment_unit": "debye",
+        "electron_count": 173,
+        "element_counts": {
+          "C": 12,
+          "H": 16,
+          "N": 3,
+          "O": 8
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C12H16N3O8",
+        "heavy_atom_count": 23,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 11,
+        "max_absolute_coordinate": 5.884387,
+        "uhf": 1
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_doublet_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 4.392361250240356,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_014_formula_dipole_min",
+      "candidate_sha256": "c8614ae1edacd6c47be2861bf55c607fcfb4d7dd2c306926b9413ee522a5c10c",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:56.915888+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "minimize",
+            "role": "main",
+            "value": 3.44,
+            "score": 0.9366846961501749,
+            "scoring_profile": "xtb_dipole_moment_minimize_0p0_20p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9366846961501749,
+        "geometry_quality_score": 1.0,
+        "score": 0.9366846961501749
+      },
+      "properties": {
+        "atom_count": 39,
+        "carbon_count": 12,
+        "charge": 0,
+        "dipole_moment": 3.44,
+        "dipole_moment_unit": "debye",
+        "electron_count": 173,
+        "element_counts": {
+          "C": 12,
+          "H": 16,
+          "N": 3,
+          "O": 8
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C12H16N3O8",
+        "heavy_atom_count": 23,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 11,
+        "max_absolute_coordinate": 5.884387,
+        "uhf": 1
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_doublet_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 4.454331375192851,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_014_formula_dipole_min",
+      "candidate_sha256": "c8614ae1edacd6c47be2861bf55c607fcfb4d7dd2c306926b9413ee522a5c10c",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:56.962902+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "dipole_moment",
+            "type": "minimize",
+            "role": "main",
+            "value": 3.44,
+            "score": 0.9366846961501749,
+            "scoring_profile": "xtb_dipole_moment_minimize_0p0_20p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9366846961501749,
+        "geometry_quality_score": 1.0,
+        "score": 0.9366846961501749
+      },
+      "properties": {
+        "atom_count": 39,
+        "carbon_count": 12,
+        "charge": 0,
+        "dipole_moment": 3.44,
+        "dipole_moment_unit": "debye",
+        "electron_count": 173,
+        "element_counts": {
+          "C": 12,
+          "H": 16,
+          "N": 3,
+          "O": 8
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O"
+        ],
+        "formula": "C12H16N3O8",
+        "heavy_atom_count": 23,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 11,
+        "max_absolute_coordinate": 5.884387,
+        "uhf": 1
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_dipole_doublet_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 4.507106832694262,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_015_two_fluorine_gap_min",
+      "candidate_sha256": "f4376d6b0ff91d042bc1066b832c128badc14ffedcec1e483d82c43d74e7ed33",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:56.388483+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.708147532389,
+            "score": 0.9581228521778071,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9581228521778071,
+        "geometry_quality_score": 1.0,
+        "score": 0.9581228521778071
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 6,
+        "charge": 0,
+        "electron_count": 72,
+        "element_counts": {
+          "C": 6,
+          "F": 2,
+          "H": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C6H2F2O2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.708147532389,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 4.479974,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.38959049992263317,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_015_two_fluorine_gap_min",
+      "candidate_sha256": "f4376d6b0ff91d042bc1066b832c128badc14ffedcec1e483d82c43d74e7ed33",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:56.519574+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.708147532389,
+            "score": 0.9581228521778071,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9581228521778071,
+        "geometry_quality_score": 1.0,
+        "score": 0.9581228521778071
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 6,
+        "charge": 0,
+        "electron_count": 72,
+        "element_counts": {
+          "C": 6,
+          "F": 2,
+          "H": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C6H2F2O2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.708147532389,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 4.479974,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.3961755000054836,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_015_two_fluorine_gap_min",
+      "candidate_sha256": "f4376d6b0ff91d042bc1066b832c128badc14ffedcec1e483d82c43d74e7ed33",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:56.546049+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.708147532389,
+            "score": 0.9581228521778071,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9581228521778071,
+        "geometry_quality_score": 1.0,
+        "score": 0.9581228521778071
+      },
+      "properties": {
+        "atom_count": 12,
+        "carbon_count": 6,
+        "charge": 0,
+        "electron_count": 72,
+        "element_counts": {
+          "C": 6,
+          "F": 2,
+          "H": 2,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C6H2F2O2",
+        "heavy_atom_count": 10,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.708147532389,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 4.479974,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.4167260001413524,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_016_c10_f2_gap_min",
+      "candidate_sha256": "60dc0d9eef4a9a7b6cdf3458c539312c71a568c11686b0bc495c10511687cbd0",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:55.699521+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.242667212871,
+            "score": 0.9999999707706946,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9999999707706946,
+        "geometry_quality_score": 1.0,
+        "score": 0.9999999707706946
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 10,
+        "charge": 0,
+        "electron_count": 98,
+        "element_counts": {
+          "C": 10,
+          "F": 2,
+          "H": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C10H4F2O2",
+        "heavy_atom_count": 14,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.242667212871,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.434484,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.41044212505221367,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_016_c10_f2_gap_min",
+      "candidate_sha256": "60dc0d9eef4a9a7b6cdf3458c539312c71a568c11686b0bc495c10511687cbd0",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:55.957726+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.242667212871,
+            "score": 0.9999999707706946,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9999999707706946,
+        "geometry_quality_score": 1.0,
+        "score": 0.9999999707706946
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 10,
+        "charge": 0,
+        "electron_count": 98,
+        "element_counts": {
+          "C": 10,
+          "F": 2,
+          "H": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C10H4F2O2",
+        "heavy_atom_count": 14,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.242667212871,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.434484,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.43061783304437995,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_016_c10_f2_gap_min",
+      "candidate_sha256": "60dc0d9eef4a9a7b6cdf3458c539312c71a568c11686b0bc495c10511687cbd0",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:56.110164+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "minimize",
+            "role": "main",
+            "value": 1.242667212871,
+            "score": 0.9999999707706946,
+            "scoring_profile": "xtb_homo_lumo_gap_minimize_0p0_10p0_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9999999707706946,
+        "geometry_quality_score": 1.0,
+        "score": 0.9999999707706946
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 10,
+        "charge": 0,
+        "electron_count": 98,
+        "element_counts": {
+          "C": 10,
+          "F": 2,
+          "H": 4,
+          "O": 2
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C10H4F2O2",
+        "heavy_atom_count": 14,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 4,
+        "homo_lumo_gap": 1.242667212871,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.434484,
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_gap_charged_closed_shell_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.43574383296072483,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_017_roy_singlepoint_energy_min",
+      "candidate_sha256": "f0e53763fe171f533a5a4931957d916e65f79dfacdf4b93ae5989d05402c1070",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:54.755625+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -50.302552312418,
+            "score": 1.0,
+            "scoring_profile": "xtb_total_energy_minimize_neg_50p3_neg_50p25_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 27,
+        "carbon_count": 12,
+        "charge": 0,
+        "electron_count": 134,
+        "element_counts": {
+          "C": 12,
+          "H": 9,
+          "N": 3,
+          "O": 2,
+          "S": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C12H9N3O2S",
+        "graph_match": true,
+        "heavy_atom_count": 18,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 5.827169953311,
+        "reference_heavy_atom_count": 18,
+        "reference_stereocenter_count": 0,
+        "stereochemistry_match": null,
+        "total_energy": -50.302552312418,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_roy_singlepoint_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.3934567500837147,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_017_roy_singlepoint_energy_min",
+      "candidate_sha256": "f0e53763fe171f533a5a4931957d916e65f79dfacdf4b93ae5989d05402c1070",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:55.149327+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -50.302552312418,
+            "score": 1.0,
+            "scoring_profile": "xtb_total_energy_minimize_neg_50p3_neg_50p25_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 27,
+        "carbon_count": 12,
+        "charge": 0,
+        "electron_count": 134,
+        "element_counts": {
+          "C": 12,
+          "H": 9,
+          "N": 3,
+          "O": 2,
+          "S": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C12H9N3O2S",
+        "graph_match": true,
+        "heavy_atom_count": 18,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 5.827169953311,
+        "reference_heavy_atom_count": 18,
+        "reference_stereocenter_count": 0,
+        "stereochemistry_match": null,
+        "total_energy": -50.302552312418,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_roy_singlepoint_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.41171862510964274,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_017_roy_singlepoint_energy_min",
+      "candidate_sha256": "f0e53763fe171f533a5a4931957d916e65f79dfacdf4b93ae5989d05402c1070",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:55.561206+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -50.302552312418,
+            "score": 1.0,
+            "scoring_profile": "xtb_total_energy_minimize_neg_50p3_neg_50p25_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 1.0,
+        "geometry_quality_score": 1.0,
+        "score": 1.0
+      },
+      "properties": {
+        "atom_count": 27,
+        "carbon_count": 12,
+        "charge": 0,
+        "electron_count": 134,
+        "element_counts": {
+          "C": 12,
+          "H": 9,
+          "N": 3,
+          "O": 2,
+          "S": 1
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C12H9N3O2S",
+        "graph_match": true,
+        "heavy_atom_count": 18,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 6,
+        "max_absolute_coordinate": 5.827169953311,
+        "reference_heavy_atom_count": 18,
+        "reference_stereocenter_count": 0,
+        "stereochemistry_match": null,
+        "total_energy": -50.302552312418,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_roy_singlepoint_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.39632912492379546,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_018_ritonavir_optimized_energy_min",
+      "candidate_sha256": "2724a5604c23b6b2d5d26ca3c1789f344a792a958cad21eedb4453c9f1d5e4d3",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:53.816150+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -148.210476869589,
+            "score": 0.8927117499133161,
+            "scoring_profile": "xtb_total_energy_minimize_neg_148p2_neg_148p15_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.8927117499133161,
+        "geometry_quality_score": 1.0,
+        "score": 0.8927117499133161
+      },
+      "properties": {
+        "atom_count": 98,
+        "carbon_count": 37,
+        "charge": 0,
+        "electron_count": 384,
+        "element_counts": {
+          "C": 37,
+          "H": 48,
+          "N": 6,
+          "O": 5,
+          "S": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C37H48N6O5S2",
+        "graph_match": true,
+        "heavy_atom_count": 50,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 13,
+        "max_absolute_coordinate": 7.68852456461144,
+        "post_optimization_graph_match": true,
+        "post_optimization_stereochemistry_match": true,
+        "reference_heavy_atom_count": 50,
+        "reference_stereocenter_count": 4,
+        "stereochemistry_match": true,
+        "total_energy": -148.210476869589,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_ritonavir_optimized_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9336721249856055,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_018_ritonavir_optimized_energy_min",
+      "candidate_sha256": "2724a5604c23b6b2d5d26ca3c1789f344a792a958cad21eedb4453c9f1d5e4d3",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:53.845285+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -148.210476869589,
+            "score": 0.8927117499133161,
+            "scoring_profile": "xtb_total_energy_minimize_neg_148p2_neg_148p15_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.8927117499133161,
+        "geometry_quality_score": 1.0,
+        "score": 0.8927117499133161
+      },
+      "properties": {
+        "atom_count": 98,
+        "carbon_count": 37,
+        "charge": 0,
+        "electron_count": 384,
+        "element_counts": {
+          "C": 37,
+          "H": 48,
+          "N": 6,
+          "O": 5,
+          "S": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C37H48N6O5S2",
+        "graph_match": true,
+        "heavy_atom_count": 50,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 13,
+        "max_absolute_coordinate": 7.68852456461144,
+        "post_optimization_graph_match": true,
+        "post_optimization_stereochemistry_match": true,
+        "reference_heavy_atom_count": 50,
+        "reference_stereocenter_count": 4,
+        "stereochemistry_match": true,
+        "total_energy": -148.210476869589,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_ritonavir_optimized_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9102178746834397,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_018_ritonavir_optimized_energy_min",
+      "candidate_sha256": "2724a5604c23b6b2d5d26ca3c1789f344a792a958cad21eedb4453c9f1d5e4d3",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:54.749952+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -148.210476869589,
+            "score": 0.8927117499133161,
+            "scoring_profile": "xtb_total_energy_minimize_neg_148p2_neg_148p15_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.8927117499133161,
+        "geometry_quality_score": 1.0,
+        "score": 0.8927117499133161
+      },
+      "properties": {
+        "atom_count": 98,
+        "carbon_count": 37,
+        "charge": 0,
+        "electron_count": 384,
+        "element_counts": {
+          "C": 37,
+          "H": 48,
+          "N": 6,
+          "O": 5,
+          "S": 2
+        },
+        "elements": [
+          "C",
+          "H",
+          "N",
+          "O",
+          "S"
+        ],
+        "formula": "C37H48N6O5S2",
+        "graph_match": true,
+        "heavy_atom_count": 50,
+        "heavy_element_diversity": 4,
+        "hetero_atom_count": 13,
+        "max_absolute_coordinate": 7.68852456461144,
+        "post_optimization_graph_match": true,
+        "post_optimization_stereochemistry_match": true,
+        "reference_heavy_atom_count": 50,
+        "reference_stereocenter_count": 4,
+        "stereochemistry_match": true,
+        "total_energy": -148.210476869589,
+        "total_energy_unit": "hartree",
+        "uhf": 0
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_total_energy_ritonavir_optimized_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:dev",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.9493666659109294,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_019_odd_element_counts_gap_max",
+      "candidate_sha256": "88c67c333f5a74fba4369c33411a7d96b74a231da88767227120d7c72df5527e",
+      "repeat": 1,
+      "started": "2026-12-17T09:47:52.852562+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.893113997256,
+            "score": 0.9991703611151806,
+            "scoring_profile": "xtb_odd_element_gap_maximize_3p6_11p9_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9991703611151806,
+        "geometry_quality_score": 1.0,
+        "score": 0.9991703611151806
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 5,
+        "charge": 0,
+        "dipole_moment": 1.851,
+        "dipole_moment_unit": "debye",
+        "electron_count": 58,
+        "element_counts": {
+          "C": 5,
+          "F": 1,
+          "H": 11,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C5H11FO",
+        "heavy_atom_count": 7,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 11.893113997256,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.753434,
+        "optimization_converged": 1,
+        "uhf": 0,
+        "hard_constraint_passed": true
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_odd_element_gap_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-xtb-6.7.1",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.4828228750266135,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_019_odd_element_counts_gap_max",
+      "candidate_sha256": "88c67c333f5a74fba4369c33411a7d96b74a231da88767227120d7c72df5527e",
+      "repeat": 2,
+      "started": "2026-12-17T09:47:53.335637+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.893113997256,
+            "score": 0.9991703611151806,
+            "scoring_profile": "xtb_odd_element_gap_maximize_3p6_11p9_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9991703611151806,
+        "geometry_quality_score": 1.0,
+        "score": 0.9991703611151806
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 5,
+        "charge": 0,
+        "dipole_moment": 1.851,
+        "dipole_moment_unit": "debye",
+        "electron_count": 58,
+        "element_counts": {
+          "C": 5,
+          "F": 1,
+          "H": 11,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C5H11FO",
+        "heavy_atom_count": 7,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 11.893113997256,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.753434,
+        "optimization_converged": 1,
+        "uhf": 0,
+        "hard_constraint_passed": true
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_odd_element_gap_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-xtb-6.7.1",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.4804035001434386,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_019_odd_element_counts_gap_max",
+      "candidate_sha256": "88c67c333f5a74fba4369c33411a7d96b74a231da88767227120d7c72df5527e",
+      "repeat": 3,
+      "started": "2026-12-17T09:47:53.366948+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "homo_lumo_gap",
+            "type": "maximize",
+            "role": "main",
+            "value": 11.893113997256,
+            "score": 0.9991703611151806,
+            "scoring_profile": "xtb_odd_element_gap_maximize_3p6_11p9_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9991703611151806,
+        "geometry_quality_score": 1.0,
+        "score": 0.9991703611151806
+      },
+      "properties": {
+        "atom_count": 18,
+        "carbon_count": 5,
+        "charge": 0,
+        "dipole_moment": 1.851,
+        "dipole_moment_unit": "debye",
+        "electron_count": 58,
+        "element_counts": {
+          "C": 5,
+          "F": 1,
+          "H": 11,
+          "O": 1
+        },
+        "elements": [
+          "C",
+          "F",
+          "H",
+          "O"
+        ],
+        "formula": "C5H11FO",
+        "heavy_atom_count": 7,
+        "heavy_element_diversity": 3,
+        "hetero_atom_count": 2,
+        "homo_lumo_gap": 11.893113997256,
+        "homo_lumo_gap_unit": "eV",
+        "max_absolute_coordinate": 3.753434,
+        "optimization_converged": 1,
+        "uhf": 0,
+        "hard_constraint_passed": true
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_odd_element_gap_dipole_gfn2_v1": {
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-xtb-6.7.1",
+            "xtb_backend": "local_xtb_cli"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 0.47820733301341534,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_020_pyrene_substituent_energy_min",
+      "candidate_sha256": "abf1fd4db5ec1310ad888e8854a86536746a4580ef73fbb28da355917b7d81e0",
+      "repeat": 1,
+      "started": "2026-12-17T09:43:42.085984+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -63.569740108545,
+            "score": 0.9965293140347906,
+            "scoring_profile": "xtb_pyrene_total_energy_minimize_neg_63p56975_neg_63p5669_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9965293140347906,
+        "geometry_quality_score": 1.0,
+        "score": 0.9965293140347906
+      },
+      "properties": {
+        "crest_conformer_count": 2,
+        "crest_min_relative_energy": 0.0,
+        "crest_version": "2.12",
+        "formal_charge": 0,
+        "formula": "C17H10N2O4",
+        "post_crest_identity_match": true,
+        "pre_search_identity_match": true,
+        "scaffold_atom_indices": [
+          1,
+          17,
+          16,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          21,
+          22
+        ],
+        "scaffold_match": true,
+        "substituent_counts": {
+          "amino": 1,
+          "carboxyl": 1,
+          "nitro": 1
+        },
+        "substitution_site_indices": [
+          0,
+          1,
+          3
+        ],
+        "total_energy": -63.569740108545,
+        "xtb_version": "6.7.1"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_pyrene_crest_energy_v1": {
+            "crest_backend": "crest_pyrene_gfn2_v1",
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-crest-2.12-xtb-6.7.1"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 251.28225604211912,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_020_pyrene_substituent_energy_min",
+      "candidate_sha256": "abf1fd4db5ec1310ad888e8854a86536746a4580ef73fbb28da355917b7d81e0",
+      "repeat": 2,
+      "started": "2026-12-17T09:43:42.087630+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -63.56973937846,
+            "score": 0.9962731438598157,
+            "scoring_profile": "xtb_pyrene_total_energy_minimize_neg_63p56975_neg_63p5669_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9962731438598157,
+        "geometry_quality_score": 1.0,
+        "score": 0.9962731438598157
+      },
+      "properties": {
+        "crest_conformer_count": 2,
+        "crest_min_relative_energy": 0.0,
+        "crest_version": "2.12",
+        "formal_charge": 0,
+        "formula": "C17H10N2O4",
+        "post_crest_identity_match": true,
+        "pre_search_identity_match": true,
+        "scaffold_atom_indices": [
+          1,
+          17,
+          16,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          21,
+          22
+        ],
+        "scaffold_match": true,
+        "substituent_counts": {
+          "amino": 1,
+          "carboxyl": 1,
+          "nitro": 1
+        },
+        "substitution_site_indices": [
+          0,
+          1,
+          3
+        ],
+        "total_energy": -63.56973937846,
+        "xtb_version": "6.7.1"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_pyrene_crest_energy_v1": {
+            "crest_backend": "crest_pyrene_gfn2_v1",
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-crest-2.12-xtb-6.7.1"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 254.43304966716096,
+      "passed": true
+    },
+    {
+      "task_id": "xtb_020_pyrene_substituent_energy_min",
+      "candidate_sha256": "abf1fd4db5ec1310ad888e8854a86536746a4580ef73fbb28da355917b7d81e0",
+      "repeat": 3,
+      "started": "2026-12-17T09:43:42.108532+00:00",
+      "status": "scored",
+      "failure_type": null,
+      "message": null,
+      "scores": {
+        "validity_gate": 1.0,
+        "domain_gate": 1.0,
+        "identity_gate": 1.0,
+        "constraint_scores": [
+          {
+            "property": "total_energy",
+            "type": "minimize",
+            "role": "main",
+            "value": -63.569738883263,
+            "score": 0.9960993905265351,
+            "scoring_profile": "xtb_pyrene_total_energy_minimize_neg_63p56975_neg_63p5669_v2",
+            "scoring_version": "linear_goal_v2"
+          }
+        ],
+        "property_score": 0.9960993905265351,
+        "geometry_quality_score": 1.0,
+        "score": 0.9960993905265351
+      },
+      "properties": {
+        "crest_conformer_count": 2,
+        "crest_min_relative_energy": 0.0,
+        "crest_version": "2.12",
+        "formal_charge": 0,
+        "formula": "C17H10N2O4",
+        "post_crest_identity_match": true,
+        "pre_search_identity_match": true,
+        "scaffold_atom_indices": [
+          1,
+          17,
+          16,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          21,
+          22
+        ],
+        "scaffold_match": true,
+        "substituent_counts": {
+          "amino": 1,
+          "carboxyl": 1,
+          "nitro": 1
+        },
+        "substitution_site_indices": [
+          0,
+          1,
+          3
+        ],
+        "total_energy": -63.569738883263,
+        "xtb_version": "6.7.1"
+      },
+      "versions": {
+        "package": "1.0.0rc1",
+        "task_pack": "1.0.0rc1",
+        "scoring": "linear_goal_v2",
+        "verifiers": {
+          "xtb_pyrene_crest_energy_v1": {
+            "crest_backend": "crest_pyrene_gfn2_v1",
+            "rdkit": "2026.3.2",
+            "verifier_image": "verifier-grounded:0.3.x-crest-2.12-xtb-6.7.1"
+          }
+        },
+        "result_schema": "3"
+      },
+      "seconds": 250.74512499989942,
+      "passed": true
+    }
+  ],
+  "excluded_pilot_summary": [
+    {
+      "task_id": "xtb_001_gap_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            5.393762076708,
+            5.393762076708,
+            5.393762076708
+          ],
+          "mean": 5.393762076708,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            2.0680558583811692e-09,
+            2.0680558583811692e-09,
+            2.0680558583811692e-09
+          ],
+          "mean": 2.0680558583811692e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.5642264168709517
+    },
+    {
+      "task_id": "xtb_002_dipole_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            3.967,
+            3.967,
+            3.967
+          ],
+          "mean": 3.967,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            1.2707638672049734e-08,
+            1.2707638672049734e-08,
+            1.2707638672049734e-08
+          ],
+          "mean": 1.2707638672049734e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.009928206913173
+    },
+    {
+      "task_id": "xtb_003_gap_max",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            11.616108163573,
+            11.616108163573,
+            11.616108163573
+          ],
+          "mean": 11.616108163573,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.795036442183062e-10,
+            9.795036442183062e-10,
+            9.795036442183062e-10
+          ],
+          "mean": 9.795036442183062e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.5031297928653657
+    },
+    {
+      "task_id": "xtb_004_gap_min",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.29922885632,
+            1.29922885632,
+            1.29922885632
+          ],
+          "mean": 1.29922885632,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.5089263489734984e-08,
+            4.5089263489734984e-08,
+            4.5089263489734984e-08
+          ],
+          "mean": 4.5089263489734984e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.984706874936819
+    },
+    {
+      "task_id": "xtb_005_dipole_max",
+      "scores": {
+        "values": [
+          0.6677939128704993,
+          0.6677939128704993,
+          0.6677939128704993
+        ],
+        "mean": 0.6677939128704993,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            10.034,
+            10.034,
+            10.034
+          ],
+          "mean": 10.034,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            7.945657769275818e-09,
+            7.945657769275818e-09,
+            7.945657769275818e-09
+          ],
+          "mean": 7.945657769275818e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.941753748804331
+    },
+    {
+      "task_id": "xtb_006_low_gap_high_dipole_opt",
+      "scores": {
+        "values": [
+          0.9974868218183057,
+          0.9974868218183057,
+          0.9974868218183057
+        ],
+        "mean": 0.9974868218183057,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.431929325415,
+            1.431929325415,
+            1.431929325415
+          ],
+          "mean": 1.431929325415,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            13.471,
+            13.471,
+            13.471
+          ],
+          "mean": 13.471,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 6.037598291877657
+    },
+    {
+      "task_id": "xtb_007_gap_dipole_window",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            3.63445148358,
+            3.63445148358,
+            3.63445148358
+          ],
+          "mean": 3.63445148358,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            3.969,
+            3.969,
+            3.969
+          ],
+          "mean": 3.969,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.796003184824414e-10,
+            9.796003184824414e-10,
+            9.796003184824414e-10
+          ],
+          "mean": 9.796003184824414e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 4.915903959423304
+    },
+    {
+      "task_id": "xtb_008_lumo_min",
+      "scores": {
+        "values": [
+          0.7574500188608072,
+          0.7574500188608072,
+          0.7574500188608072
+        ],
+        "mean": 0.7574500188608072,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "lumo_energy": {
+          "values": [
+            -8.5664,
+            -8.5664,
+            -8.5664
+          ],
+          "mean": -8.5664,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 4.527967208065093
+    },
+    {
+      "task_id": "xtb_009_polarizability_dipole_opt",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "polarizability_per_heavy_atom": {
+          "values": [
+            9.343098600000001,
+            9.343098600000001,
+            9.343098600000001
+          ],
+          "mean": 9.343098600000001,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "dipole_moment": {
+          "values": [
+            3.969,
+            3.969,
+            3.969
+          ],
+          "mean": 3.969,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            9.796003184824414e-10,
+            9.796003184824414e-10,
+            9.796003184824414e-10
+          ],
+          "mean": 9.796003184824414e-10,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 6.850381624884903
+    },
+    {
+      "task_id": "xtb_010_solvation_selectivity_alpb",
+      "scores": {
+        "values": [
+          0.722355850841564,
+          0.722355850841564,
+          0.722355850841564
+        ],
+        "mean": 0.722355850841564,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "alpb_water_hexane_selectivity": {
+          "values": [
+            0.23772563040053657,
+            0.23772563040053657,
+            0.23772563040053657
+          ],
+          "mean": 0.23772563040053657,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            7.945657769275818e-09,
+            7.945657769275818e-09,
+            7.945657769275818e-09
+          ],
+          "mean": 7.945657769275818e-09,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 5.182300582993776
+    },
+    {
+      "task_id": "xtb_011_electrophilicity_max",
+      "scores": {
+        "values": [
+          0.7577084198211118,
+          0.7577084198211118,
+          0.7577084198211118
+        ],
+        "mean": 0.7577084198211118,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "global_electrophilicity": {
+          "values": [
+            2.4939,
+            2.4939,
+            2.4939
+          ],
+          "mean": 2.4939,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            4.8898809542248465e-08,
+            4.8898809542248465e-08,
+            4.8898809542248465e-08
+          ],
+          "mean": 4.8898809542248465e-08,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 10.103255667258054
+    },
+    {
+      "task_id": "xtb_012_fukui_carbon_site",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "max_f_plus_on_carbon": {
+          "values": [
+            0.276,
+            0.276,
+            0.276
+          ],
+          "mean": 0.276,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "f_plus_contrast": {
+          "values": [
+            0.09400000000000003,
+            0.09400000000000003,
+            0.09400000000000003
+          ],
+          "mean": 0.09400000000000003,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            0.009493110657446084,
+            0.009493110657446084,
+            0.009493110657446084
+          ],
+          "mean": 0.009493110657446084,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 3.5558489593677223
+    },
+    {
+      "task_id": "xtb_013_hessian_thermo_stability",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "entropy_298_per_heavy_atom": {
+          "values": [
+            76.094775,
+            76.094775,
+            76.094775
+          ],
+          "mean": 76.094775,
+          "sd": 0.0,
+          "span": 0.0
+        },
+        "relaxation_energy": {
+          "values": [
+            0.007764837583575129,
+            0.007764837583575129,
+            0.007764837583575129
+          ],
+          "mean": 0.007764837583575129,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 4.130330209620297
+    },
+    {
+      "task_id": "xtb_014_formula_dipole_min",
+      "scores": {
+        "values": [
+          0.9366846961501749,
+          0.9366846961501749,
+          0.9366846961501749
+        ],
+        "mean": 0.9366846961501749,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "dipole_moment": {
+          "values": [
+            3.44,
+            3.44,
+            3.44
+          ],
+          "mean": 3.44,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 23.28478658432141
+    },
+    {
+      "task_id": "xtb_015_two_fluorine_gap_min",
+      "scores": {
+        "values": [
+          0.9581228521778071,
+          0.9581228521778071,
+          0.9581228521778071
+        ],
+        "mean": 0.9581228521778071,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.708147532389,
+            1.708147532389,
+            1.708147532389
+          ],
+          "mean": 1.708147532389,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.068230291362852
+    },
+    {
+      "task_id": "xtb_016_c10_f2_gap_min",
+      "scores": {
+        "values": [
+          0.9999999707706946,
+          0.9999999707706946,
+          0.9999999707706946
+        ],
+        "mean": 0.9999999707706946,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            1.242667212871,
+            1.242667212871,
+            1.242667212871
+          ],
+          "mean": 1.242667212871,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.049428124446422
+    },
+    {
+      "task_id": "xtb_017_roy_singlepoint_energy_min",
+      "scores": {
+        "values": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean": 1.0,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -50.302552340349,
+            -50.302552340349,
+            -50.302552340349
+          ],
+          "mean": -50.302552340349,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.6694441670551896
+    },
+    {
+      "task_id": "xtb_018_ritonavir_optimized_energy_min",
+      "scores": {
+        "values": [
+          0.9217259834005251,
+          0.9217259834005251,
+          0.9217259834005251
+        ],
+        "mean": 0.9217259834005251,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -148.21135440277,
+            -148.21135440277,
+            -148.21135440277
+          ],
+          "mean": -148.21135440277,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 53.12062562489882
+    },
+    {
+      "task_id": "xtb_019_odd_element_counts_gap_max",
+      "scores": {
+        "values": [
+          0.9991703611151806,
+          0.9991703611151806,
+          0.9991703611151806
+        ],
+        "mean": 0.9991703611151806,
+        "sd": 0.0,
+        "span": 0.0
+      },
+      "properties": {
+        "homo_lumo_gap": {
+          "values": [
+            11.893113997256,
+            11.893113997256,
+            11.893113997256
+          ],
+          "mean": 11.893113997256,
+          "sd": 0.0,
+          "span": 0.0
+        }
+      },
+      "total_seconds": 2.1110227908939123
+    },
+    {
+      "task_id": "xtb_020_pyrene_substituent_energy_min",
+      "scores": {
+        "values": [
+          0.9959600487729611,
+          0.9969803557906257,
+          0.9963813484215396
+        ],
+        "mean": 0.9964405843283755,
+        "sd": 0.0005127263130247288,
+        "span": 0.0010203070176646456
+      },
+      "properties": {
+        "total_energy": {
+          "values": [
+            -63.569738486139,
+            -63.569741394014,
+            -63.569739686843
+          ],
+          "mean": -63.56973985566533,
+          "sd": 1.4612699921215605e-06,
+          "span": 2.907875000346394e-06
+        }
+      },
+      "total_seconds": 793.2331115407869
+    }
+  ]
+}

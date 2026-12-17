@@ -3,7 +3,7 @@
 Canonical track name: `open_generation_xtb`. Task IDs: `xtb_NNN_description`.
 
 
-更新日期：2026-07-30
+更新日期：2026-12-17
 
 ## 1. Track 边界与答案格式
 
@@ -89,9 +89,33 @@ direct-XYZ 路径解析坐标、推断连通性并应用 task-level structural d
 python scripts/validation/check_xtb_xyz_samples.py --answers /path/to/answers.jsonl。
 脚本不提供默认答案，也不允许空输入被误判为验证通过。
 
-开发测试夹具仅用于回归检查，不进入 wheel/sdist。私有校准 raw answers
-仍不进入公开 Git 或发行包；校准脚本需要显式 --answers 参数。
+开发夹具和来源清单均排除在 wheel/sdist 之外。完整私有校准集仍不随包提供。
+校准脚本需要显式 --answers 参数。
 任务 020 的 CREST/xTB 是外部运行时依赖，缺失时不得把候选计为零分。
+
+### 严格全量回归
+
+在仓库根目录用 Python 3.12 执行 `uv sync --frozen`。用
+`conda env create -f envs/crest-xtb.yml` 准备科学工具，确保 PATH 可找到
+xTB 6.7.1 且 verifier 能发现 vgb-crest 中的 CREST 2.12。可将该环境的 bin
+目录追加到 PATH。以下两个命令分别做一次全量验收和三次独立复算。
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+.venv/bin/python scripts/validation/check_xtb_full_regression.py --output artifacts/xtb-once.jsonl
+.venv/bin/python scripts/validation/check_xtb_full_regression.py --workers 3 --repeats 3 --output artifacts/xtb-three.jsonl
+```
+
+默认读取 `tests/fixtures/open_generation_xtb_regression_answers.jsonl`，
+可用 `--answers` 指定另一份完整 JSONL。默认单进程、一次，输出文件必须是新路径。
+每行按完成顺序记录 task_id、repeat、原始输入行 SHA-256（去掉换行符）、UTC 开始时间、
+秒数、性质、分项、门控及异常。按 task_id 和 repeat 对齐，勿按行号对齐。
+缺失、重复、未知 ID 或正式任务数偏离 20 时拒绝启动。每次必须 scored、无失败、
+得分在 [0.6, 1]。多次运行另核对 X020 最高与最低能量之差。
+全部通过返回 0，任一失败或执行中断返回非零。中断后应保留已有输出并换新路径重跑。
+更新主输入时同步维护同名 `.provenance.json`，执行
+`.venv/bin/python -m pytest tests/test_xtb_full_regression.py tests/test_packaging.py`，
+另存带日期的[验收报告](../research/2026-12-17-xtb-full-regression-validation.md)。
 
 
 ## 6. 化学解释边界
